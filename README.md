@@ -151,7 +151,6 @@ python attacker.py flood --to 0600000000 --count 5
 - Envoi par un vrai réseau SMS.
 - Code de contrainte : un second PIN qui envoie l'alerte en silence.
 
-## Auteurs
 
 ## Sondous Elkhanouss
 ## GSTR3
